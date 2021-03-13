@@ -3,4 +3,4 @@ Happy Learning
 
 ![Qlik Community](https://community.qlik.com/)
 
-Vikas Mahajan
+
